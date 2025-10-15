@@ -1,3 +1,4 @@
+// ProductManager manages product-related operations for the demo.
 public class ProductManager {
     private String name;
 
@@ -13,6 +14,8 @@ public class ProductManager {
         this.name = name;
     }
 
+    // Calculates and returns the final price after applying a percentage discount.
+    // Example: price=100, percent=15 -> returns 85.00
     public double calculateDiscount(double price, double percent) {
         if (price < 0) throw new IllegalArgumentException("price must be >= 0");
         if (percent < 0 || percent > 100) throw new IllegalArgumentException("percent must be between 0 and 100");
